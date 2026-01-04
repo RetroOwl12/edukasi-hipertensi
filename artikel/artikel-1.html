@@ -1,0 +1,235 @@
+    <!DOCTYPE html>
+    <html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <title>Apa Itu Hipertensi?</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Penjelasan lengkap tentang apa itu hipertensi, pengertian, dan bahayanya bagi kesehatan.">
+        <link rel="stylesheet" href="../css/style.css">
+    </head>
+    <body>
+
+    <nav class="navigation">
+        <a class="logo" href="../index.html"><span>Hiper</span>Tensi</a>
+    </nav>
+
+    <!-- BREADCRUMB -->
+<div class="breadcrumb">
+    <a href="../index.html">Beranda</a>
+    <span>/</span>
+    <a href="index.html">Artikel</a>
+    <span>/</span>
+    <span class="current">Apa Itu Hipertensi</span>
+</div>
+
+    <section class="our-stroy-text" style="max-width:900px;margin:60px auto;">
+        <h2>Apa Itu Hipertensi?</h2>
+
+<p>
+    Hipertensi atau tekanan darah tinggi adalah kondisi ketika tekanan darah
+    berada di atas batas normal secara terus-menerus. Seseorang dikatakan
+    mengalami hipertensi apabila tekanan darah sistolik mencapai
+    <strong>≥140 mmHg</strong> dan/atau tekanan darah diastolik
+    <strong>≥90 mmHg</strong>.
+</p>
+
+<p>
+    Tekanan darah sendiri adalah tekanan yang diberikan oleh darah terhadap
+    dinding pembuluh darah saat jantung memompa darah ke seluruh tubuh.
+    Jika tekanan ini terlalu tinggi dalam jangka waktu lama, maka dapat
+    menyebabkan kerusakan pada pembuluh darah dan organ-organ vital.
+</p>
+
+<p>
+    Hipertensi sering disebut sebagai <em>silent killer</em> karena pada banyak
+    kasus tidak menimbulkan gejala yang jelas. Banyak penderita merasa sehat
+    dan baru menyadari dirinya mengalami hipertensi setelah terjadi
+    komplikasi serius.
+</p>
+
+<h3>Jenis-Jenis Hipertensi</h3>
+<p>
+    Secara umum, hipertensi dibagi menjadi dua jenis, yaitu:
+</p>
+<ul>
+    <li>
+        <strong>Hipertensi Primer</strong><br>
+        Merupakan jenis hipertensi yang paling sering terjadi dan tidak
+        diketahui penyebab pastinya. Faktor gaya hidup seperti pola makan,
+        kurang aktivitas fisik, dan stres berperan besar.
+    </li>
+    <li>
+        <strong>Hipertensi Sekunder</strong><br>
+        Terjadi akibat kondisi medis tertentu, seperti penyakit ginjal,
+        gangguan hormon, atau penggunaan obat-obatan tertentu.
+    </li>
+</ul>
+
+<h3>Mengapa Hipertensi Berbahaya?</h3>
+<p>
+    Tekanan darah tinggi yang tidak terkontrol dapat menyebabkan berbagai
+    komplikasi serius, antara lain:
+</p>
+<ul>
+    <li>
+        <strong>Stroke</strong> – akibat pecah atau tersumbatnya pembuluh darah
+        di otak
+    </li>
+    <li>
+        <strong>Penyakit jantung</strong> – seperti gagal jantung dan serangan
+        jantung
+    </li>
+    <li>
+        <strong>Kerusakan ginjal</strong> – karena pembuluh darah ginjal rusak
+        secara perlahan
+    </li>
+    <li>
+        <strong>Gangguan penglihatan</strong> – akibat kerusakan pembuluh darah
+        pada mata
+    </li>
+</ul>
+
+<h3>Gejala Hipertensi</h3>
+<p>
+    Pada sebagian besar kasus, hipertensi tidak menimbulkan gejala.
+    Namun, pada kondisi tertentu dapat muncul beberapa tanda seperti:
+</p>
+<ul>
+    <li>Sakit kepala terutama di bagian belakang kepala</li>
+    <li>Pusing atau kepala terasa berat</li>
+    <li>Mudah lelah</li>
+    <li>Penglihatan kabur</li>
+    <li>Nyeri dada atau sesak napas (pada kondisi berat)</li>
+</ul>
+
+<p>
+    Karena gejalanya sering tidak jelas, satu-satunya cara paling efektif
+    untuk mengetahui kondisi tekanan darah adalah dengan melakukan
+    pemeriksaan secara rutin.
+</p>
+
+<h3>Pentingnya Pemeriksaan Tekanan Darah</h3>
+<p>
+    Pemeriksaan tekanan darah secara rutin sangat penting, terutama bagi
+    orang dewasa dan mereka yang memiliki faktor risiko seperti riwayat
+    keluarga, obesitas, atau kebiasaan merokok.
+</p>
+
+<p>
+    Dengan mengetahui tekanan darah lebih awal, hipertensi dapat dikendalikan
+    melalui perubahan gaya hidup sehat dan, bila diperlukan, pengobatan
+    sesuai anjuran tenaga medis.
+</p>
+
+        <div class="bp-check" id="cek-tensi">
+        <h3>Cek Tekanan Darah Anda</h3>
+        <p class="bp-desc">
+            Masukkan nilai sistolik dan diastolik untuk melihat kategori tekanan darah (edukasi).
+        </p>
+
+        <div class="bp-field">
+            <label for="sistolik">Sistolik (mmHg)</label>
+            <input type="number" id="sistolik" placeholder="Contoh: 120">
+        </div>
+
+        <div class="bp-field">
+            <label for="diastolik">Diastolik (mmHg)</label>
+            <input type="number" id="diastolik" placeholder="Contoh: 80">
+        </div>
+
+        <div class="bp-actions">
+            <button class="bp-btn primary" type="button" onclick="cekTekananDarah()">
+                <i class="fa-solid fa-stethoscope"></i> Cek Hasil
+            </button>
+            <button class="bp-btn secondary" type="button" onclick="resetTensi()">
+                Reset
+            </button>
+        </div>
+
+        <div id="hasil" class="bp-result">
+            Hasil akan tampil di sini.
+        </div>
+
+        <p class="bp-note">
+            *Hasil ini bersifat edukatif dan bukan diagnosis medis. Jika ragu atau muncul gejala berat, konsultasikan ke tenaga kesehatan.*
+        </p>
+    </div>
+
+
+
+        <a href="index.html">← Kembali ke Daftar Artikel</a>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+
+            <!--**company-box**-->
+            <div class="footer-company-box">
+                <!--logo-->
+                <a class="logo" href="index.html"><span>Hiper</span>Tensi</a>
+
+                <!--details-->
+                <p>
+                    Website edukasi hipertensi yang bertujuan meningkatkan
+                    kesadaran masyarakat tentang bahaya tekanan darah tinggi
+                    serta cara pencegahannya.
+                </p>
+
+                <!--social-box-->
+                <div class="footer-social">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!--**link-box***-->
+            <div class="footer-link-box">
+                <strong>Menu Utama</strong>
+                <ul>
+                    <li><a href="#hero">Beranda</a></li>
+                    <li><a href="#our_story">Tentang Hipertensi</a></li>
+                    <li><a href="#our-services">Edukasi</a></li>
+                    <li><a href="#why-choose-us">Pencegahan</a></li>
+                    <li><a href="#testimonials">Fakta</a></li>
+                </ul>
+            </div>
+
+            <!--**link-box***-->
+            <div class="footer-link-box">
+                <strong>Referensi</strong>
+                <ul>
+                    <li><a href="#">World Health Organization (WHO)</a></li>
+                    <li><a href="#">Kementerian Kesehatan RI</a></li>
+                    <li><a href="#">Artikel Kesehatan</a></li>
+                </ul>
+            </div>
+
+            <!--**link-box***-->
+            <div class="footer-link-box">
+                <strong>Informasi</strong>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Disclaimer</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!--**bottom**********************-->
+        <div class="footer-bottom">
+            <span class="footer-owner">
+                Edukasi Hipertensi
+            </span>
+            <span class="copyright">
+                &#169; 2026 Edukasi Hipertensi. All rights reserved.
+            </span>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+
+    </body>
+    </html>
